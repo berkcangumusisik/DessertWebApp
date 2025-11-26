@@ -43,7 +43,6 @@ function App() {
   };
   return (
     <div className="min-h-screen bg-[#fcf8f6] font-sans py-12 px-4 md:px-12 lg:px-20">
-      {/* Modal Overlay */}
       {isOrderConfirmed && (
         <OrderConfirmedModal cart={cart} onStartNewOrder={handleStartNewOrder} />
       )}
@@ -51,7 +50,6 @@ function App() {
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 relative">
           
-          {/* Ürün Listesi */}
           <div className="lg:col-span-2">
             <h1 className="text-4xl font-bold text-rose-900 mb-8">Desserts</h1>
             
@@ -72,7 +70,6 @@ function App() {
             </div>
           </div>
 
-          {/* Sepet Sidebar */}
           <div className="lg:col-span-1">
              <CartSidebar 
                 cartItems={cart}
